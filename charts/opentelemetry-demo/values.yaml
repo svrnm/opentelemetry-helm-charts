@@ -317,6 +317,8 @@ components:
         value: "8016"
       - name: FLAGD_PROTOCOL
         value: grpc
+      - name: OFREP_ENDPOINT
+        value: http://$(FLAGD_HOST):$(FLAGD_OFREP_PORT)
       - name: MCP_ENDPOINT
         value: mcp
       - name: MCP_PORT
@@ -466,6 +468,8 @@ components:
         value: "8016"
       - name: FLAGD_PROTOCOL
         value: grpc
+      - name: OFREP_ENDPOINT
+        value: http://$(FLAGD_HOST):$(FLAGD_OFREP_PORT)
       - name: OTEL_EXPORTER_OTLP_ENDPOINT
         value: http://$(OTEL_COLLECTOR_NAME):4318
       - name: OTEL_EXPORTER_OTLP_PROTOCOL
@@ -537,6 +541,8 @@ components:
         value: "8016"
       - name: FLAGD_PROTOCOL
         value: grpc
+      - name: OFREP_ENDPOINT
+        value: http://$(FLAGD_HOST):$(FLAGD_OFREP_PORT)
       - name: OTEL_RESOURCE_ATTRIBUTES_EXTRA
         value: service.criticality=medium
     resources:
@@ -780,6 +786,8 @@ components:
         value: "8013"
       - name: FLAGD_OFREP_PORT
         value: "8016"
+      - name: OFREP_ENDPOINT
+        value: http://$(FLAGD_HOST):$(FLAGD_OFREP_PORT)
       - name: AGENT_ENDPOINT
         value: agent
       - name: AGENT_PORT
@@ -840,6 +848,8 @@ components:
         value: "8016"
       - name: FLAGD_PROTOCOL
         value: grpc
+      - name: OFREP_ENDPOINT
+        value: http://$(FLAGD_HOST):$(FLAGD_OFREP_PORT)
       - name: OTEL_EXPORTER_OTLP_ENDPOINT
         value: http://$(OTEL_COLLECTOR_NAME):4318
       - name: IPV6_ENABLED
@@ -876,6 +886,12 @@ components:
         value: flagd
       - name: FLAGD_PORT
         value: "8013"
+      - name: FLAGD_OFREP_PORT
+        value: "8016"
+      - name: FLAGD_PROTOCOL
+        value: grpc
+      - name: OFREP_ENDPOINT
+        value: http://$(FLAGD_HOST):$(FLAGD_OFREP_PORT)
       - name: GOMEMLIMIT
         value: 16MiB
       - name: OTEL_GO_X_OBSERVABILITY

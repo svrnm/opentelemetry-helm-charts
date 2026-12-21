@@ -6,6 +6,16 @@
 > release and then install the new version.
 
 
+## To 0.43.2
+
+* `agent`, `checkout`, `email`, `payment`, `load-generator` and
+  `product-catalog` now get an `OFREP_ENDPOINT` environment variable, composed
+  from `FLAGD_HOST` and `FLAGD_OFREP_PORT`. The next demo release reads the
+  OFREP base URL only from `OFREP_ENDPOINT` and no longer falls back to
+  `FLAGD_HOST`/`FLAGD_OFREP_PORT`. `product-catalog` also gets
+  `FLAGD_PROTOCOL` and `FLAGD_OFREP_PORT`. If you override flagd's address,
+  override `OFREP_ENDPOINT` too.
+
 ## To 0.43.1
 
 * The collector now collects the Valkey server log from the `valkey-cart`
